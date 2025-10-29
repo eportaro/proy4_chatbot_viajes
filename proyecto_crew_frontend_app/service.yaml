@@ -1,0 +1,12 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: servicio-frontend-streamlit-eduardo-portaro
+spec:
+  template:
+    spec:
+      containers:
+        - image: us-central1-docker.pkg.dev/gemini-project-466405/repo-crewai-streamlit-frontend/image-v1-streamlit-datapath:latest
+          env:
+          ports:
+            - containerPort: 4000
